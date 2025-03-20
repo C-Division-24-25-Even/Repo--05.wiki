@@ -1,4 +1,3 @@
-# Team Information
 |Sl.No  |Name of the Members|Roll No.|USN|Email-ID|Mobile No|
 |-------|-------------------|--------|---|--------|---------|
 01|Deepak Basavaraj Nandi|303|01FE24BCS156|01fe24bcs156@kletech.ac.in|9591389865
