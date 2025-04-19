@@ -61,3 +61,6 @@
 ### Design 4
 ![image](https://github.com/user-attachments/assets/094f208b-ce9a-4f89-9ef4-082f6eab9c72)
 
+### Function Clustering
+![image](https://github.com/user-attachments/assets/2b931e53-437e-4759-968f-bf5492672616)
+
