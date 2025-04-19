@@ -1,4 +1,4 @@
-###Activity 5
+### Activity 5
 
 |sl.No|Functions from User Perspective|Function from Designer perspective|
 |-----|-------------------------------|----------------------------------|
@@ -12,7 +12,7 @@
 |8||Through sensor|
 |9||Grip to handle the medicine|
 
-###Concept Design
+### Concept Design
 |sl.No|Subfunctions|Concept 1|Concept 2|Concept 3|Concept 4|
 |-----|------------|---------|----------|---------|---------|
 |1|Sensing colours|photodiodes|Spectrometer|RGB sensor|CMOS Sensor|
@@ -22,6 +22,28 @@
 |5|Time Display|7-segment display|LCD display|DS3231|LCD Display|
 |6|Communication Interface|Bluetooth Module|ESP32(Built-in WIFI)|Zigbee CC2500|Bluetooth MOdule|
 
-###Function Tree
+### Function Tree
 ![image](https://github.com/user-attachments/assets/da737f93-5d5e-49b2-a4f6-80616c8d4d23)
 
+## Pugh chart
+
+### Assign weights to the objectives
+|Objectives|Weights|
+|----------|--------|
+|safety|8|
+|Usability|7|
+|Portability|5|
+|Storage|4|
+|Cost|7|
+
+### Pugh chart for 4 alternate designs
+|Design Objective|Weights|Design 1|Design 2|Design 3|Design 4|
+|----------------|-------|--------|--------|--------|---------|
+|Safety|8|+|++|Datum|-|
+|Usability|7|+|++|Datum|+|
+|Portability|5|+|++|Datum|-|
+|Storage|4|+|+|Datum|--|
+|Cost|7|-|-|Datum|+|
+|Score(+)||24|39|0|14|
+|Score(-)||7|7|0|21|
+|Total|31|17|32|0|-7|
