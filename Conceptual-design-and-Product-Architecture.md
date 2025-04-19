@@ -47,3 +47,8 @@
 |Score(+)||24|39|0|14|
 |Score(-)||7|7|0|21|
 |Total|31|17|32|0|-7|
+
+### Design 1
+
+### Design 2
+![image](https://github.com/user-attachments/assets/538a01f7-e76e-4e14-a79b-77a68650ea79)
