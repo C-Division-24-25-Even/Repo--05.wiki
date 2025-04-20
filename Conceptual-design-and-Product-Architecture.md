@@ -64,3 +64,28 @@
 ### Function Clustering
 ![image](https://github.com/user-attachments/assets/2b931e53-437e-4759-968f-bf5492672616)
 
+### Subsystem List
+|sl.No|Subsystem|
+|-----|---------|
+|1|Selecting unit|
+|2|Sensing unit|
+|3|Controlling unit|
+
+### Interaction Details
+|Subsystem 1|Subsytem 2|Subsystem 3|
+|-----------|----------|-----------|
+|Spatial||||
+|Data|Yes|Yes|
+|Material||||
+
+|Subsystem 2|Subsytem 1|Subsytem 3|
+|-----------|----------|-----------|
+|Spatial|Yes||
+|Data||Yes|
+|Material||||
+
+|Subsystem 3|Subsystem 1|Subsystem 2|
+|-----------|----------|-----------|
+|Spatial|Yes||
+|Data||Yes|
+|Material||||
