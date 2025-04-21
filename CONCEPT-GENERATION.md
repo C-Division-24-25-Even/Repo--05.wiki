@@ -19,3 +19,11 @@
 |4|Bot Movement|Linear Motion|Rotatory Motion|Cartesian Motion|Sliding Motion|
 |5|Time Display|7-segment display|LCD display|DS3231|LCD Display|
 |6|Communication Interface|Bluetooth Module|ESP32(Built-in WIFI)|Zigbee CC2500|Bluetooth Module|
+
+### Morphological chart
+|sl.No|Subfunction|Means 1|Means 2|Means 3|Means 4|
+|-----|-----------|--------|------|-------|--------|
+|1|Sensing Colours|RGB sensor![image](https://github.com/user-attachments/assets/8e215733-b609-4975-b893-e5c91444a102)|CMOS Sensors![image](https://github.com/user-attachments/assets/726c64af-ee89-4648-a5dd-3f9d0e73fdfd)|Photodiodes![image](https://github.com/user-attachments/assets/a36d0f05-f07d-4d75-8d72-6e1d7bcfeb15)|Spectrometer![image](https://github.com/user-attachments/assets/82f2b6b3-820f-4687-98b3-0bec3d4a3794)|
+|2|Time indicator|Siren![image](https://github.com/user-attachments/assets/48b18dce-f678-4f4e-839d-9b5a7863828d)|Buzzer![image](https://github.com/user-attachments/assets/efd9f76c-1e72-4106-bc4f-f521a14d19f8)|Speaker![image](https://github.com/user-attachments/assets/fc14d568-94f2-446f-8198-8047ea81d5cf)|LED indicator![image](https://github.com/user-attachments/assets/ec30b3cf-faa5-4315-85ad-467ca06829b1)|
+|3|Medicine holder|Robotic arm![image](https://github.com/user-attachments/assets/27712fbb-4186-4c06-bba3-b7308c155d10)|Robotic clamp|Gripper belt![image](https://github.com/user-attachments/assets/3bced500-a0e8-4763-8484-dfe8ca4e72c3)|Edge Clamping![image](https://github.com/user-attachments/assets/c3ac79be-5a1d-409d-a8c5-a9941abf2831)|
+|4|Bot movement|Linear Motion![image](https://github.com/user-attachments/assets/c33ffe89-a92b-42dd-ba0d-30b10dc2cb40)|Rotatory Motion![image](https://github.com/user-attachments/assets/9edacaa6-da36-455d-8fa0-4e7c5ab36e2a)|Cartesian Motion![image](https://github.com/user-attachments/assets/a23c0b19-9762-49ce-af6a-faa68bf63583)|Sliding Motion![image](https://github.com/user-attachments/assets/7beeb5f6-9061-4b51-a2a3-224df450c6b9)|
