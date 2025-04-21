@@ -33,3 +33,16 @@
 ### Function Tree
 ![image](https://github.com/user-attachments/assets/da737f93-5d5e-49b2-a4f6-80616c8d4d23)
 
+### Design 1
+
+![image](https://github.com/user-attachments/assets/215f75fd-6341-451c-8116-1b6e2c0ef628)
+
+### Design 2
+![image](https://github.com/user-attachments/assets/538a01f7-e76e-4e14-a79b-77a68650ea79)
+
+### Design 3
+![image](https://github.com/user-attachments/assets/f54468fc-579e-4104-b334-a7a57c54931b)
+
+### Design 4
+![image](https://github.com/user-attachments/assets/094f208b-ce9a-4f89-9ef4-082f6eab9c72)
+
