@@ -30,3 +30,6 @@
 |5|Time display|LCD Display![image](https://github.com/user-attachments/assets/a757287e-3fed-428f-834a-74491b176690)|7-Segment display![image](https://github.com/user-attachments/assets/244355f3-d65f-46eb-b200-173a5f1b9624)|DS3231(RTC)![image](https://github.com/user-attachments/assets/338a0446-042a-47d3-a5a5-7eae57f5a464)|
 |6|Communication Interface|Blue tooth![image](https://github.com/user-attachments/assets/9fbb66e5-2a5a-4e58-95b8-c1e76f734152)|ESP 32![image](https://github.com/user-attachments/assets/053a1f89-5b36-4196-99fc-44c15ba34c2b)|Zigbee CC2500![image](https://github.com/user-attachments/assets/8cd8e9ff-2b85-4524-b410-200e980eda3a)|
 
+### Function Tree
+![image](https://github.com/user-attachments/assets/da737f93-5d5e-49b2-a4f6-80616c8d4d23)
+
