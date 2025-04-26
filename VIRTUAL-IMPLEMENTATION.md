@@ -14,15 +14,24 @@
 ![image](https://github.com/user-attachments/assets/0dff7565-ebbf-4bf7-8552-4d70b14bb4fd)
 
 ### 3D Sketch
+Main base and rotating base
 ![image](https://github.com/user-attachments/assets/15c4294b-357f-4a7f-b877-ffcc991940b4)
 
+Calvicle
 ![image](https://github.com/user-attachments/assets/33b138e6-6c75-4b3d-a198-52f7a14619b7)
 
+Shoulder Link
 ![image](https://github.com/user-attachments/assets/6fca0768-caae-46cd-be63-60fa34dd42b6)
 
+Robotic Arm
 ![image](https://github.com/user-attachments/assets/33b89bd5-7c28-4eeb-bc9e-db2f282dd314)
 
+Holder
 ![image](https://github.com/user-attachments/assets/d5d08fb8-9486-4510-b9eb-cd8db0e57ad0)
+
+### Circuit Diagram
+![image](https://github.com/user-attachments/assets/67a1587e-b803-44a7-91e1-91fc8372d0f0)
+
 
 
 
