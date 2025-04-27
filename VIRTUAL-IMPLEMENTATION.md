@@ -11,6 +11,10 @@
 
 ![image](https://github.com/user-attachments/assets/75e266b9-0086-403b-a1db-4f2565258dd7)
 
+![image](https://github.com/user-attachments/assets/85c8f0fb-a530-461b-83ec-0de48b9c49cc)
+
+![image](https://github.com/user-attachments/assets/45127e2d-0651-4c1a-a027-f0cb1cf9c038)
+
 ![image](https://github.com/user-attachments/assets/0dff7565-ebbf-4bf7-8552-4d70b14bb4fd)
 
 ### 3D Sketch
@@ -28,6 +32,11 @@ Robotic Arm
 
 Holder
 ![image](https://github.com/user-attachments/assets/d5d08fb8-9486-4510-b9eb-cd8db0e57ad0)
+
+Gear
+![image](https://github.com/user-attachments/assets/cf7b5653-8023-402e-8f5f-75c797e160e7)
+
+![image](https://github.com/user-attachments/assets/6cc75788-0d08-4673-b661-e253b5a07c78)
 
 ### Circuit Diagram
 ![image](https://github.com/user-attachments/assets/67a1587e-b803-44a7-91e1-91fc8372d0f0)
