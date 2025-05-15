@@ -47,8 +47,18 @@ Gear
 |Main base| 70x70x25| Acrylic sheet| 06|
 |Rotatory base| fi(60)x25| Acrylic sheet|02|
 |Shoulder link(rectangle part removed)| 167.94x35x5(33x12x5)| Acrylic sheet| 02(04)|
-
-
+|Robotic arm(2rectangles part removed)| 168x38x20(33x12x5)(10x65x38)| Acrylic sheet| 01(02)(01)|
+|Rectangle| 33x25x12| Acrylic sheet|01|
+|Holder(retained rectangle)(removed rectangle)| 35x118.496x35(33x12x75)(8x27x35)| Acrylic sheet| 01(01)(01)|
+|Calvicle(rectangle part removed)| 62.32x45x5(33.12x5)| 02(01)|
+|Stepper Motor|| OTS| 01|
+|Servo Motor||OTS|04|
+|Led||OTS|04|
+|ESP 32||OTS|01|
+|Adapter| 5V,12V| OTS|01|
+|Sensor| RGB| OTS| 01|
+|Indicator| Buzzer| OTS| 01|
+|LCD| 16x4| OTS| 01|
 
 
 
