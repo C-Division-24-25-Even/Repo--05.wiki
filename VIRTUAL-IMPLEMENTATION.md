@@ -44,6 +44,7 @@ Gear
 ### Bill Of Materials
 |Parts| Specifications in(mm)| Nature| Quantity|
 |-----|-----------------------|-------|--------|
+|Main base| 70x70x25| Acrylic sheet| 06|
 
 
 
