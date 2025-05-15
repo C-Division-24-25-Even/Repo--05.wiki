@@ -45,6 +45,8 @@ Gear
 |Parts| Specifications in(mm)| Nature| Quantity|
 |-----|-----------------------|-------|--------|
 |Main base| 70x70x25| Acrylic sheet| 06|
+|Rotatory base| fi(60)x25| Acrylic sheet|02|
+|Shoulder link(rectangle part removed)| 167.94x35x5(33x12x5)| Acrylic sheet| 02(04)|
 
 
 
