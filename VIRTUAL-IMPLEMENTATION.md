@@ -41,6 +41,9 @@ Gear
 ### Circuit Diagram
 ![image](https://github.com/user-attachments/assets/67a1587e-b803-44a7-91e1-91fc8372d0f0)
 
+### Bill Of Materials
+||Parts||Specifications in(mm)||Nature||Quantity
+
 
 
 
