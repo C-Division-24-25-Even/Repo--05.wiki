@@ -15,6 +15,7 @@ Mass of prototype=1.2*240.093688
 Force=m*g
 
     =288.112416*9.8
+
     =2823.5016768N
 
 Torque=F*r
