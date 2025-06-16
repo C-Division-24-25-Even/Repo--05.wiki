@@ -19,24 +19,26 @@
 
 ### 3D Sketch
 Main base and rotating base
-![image](https://github.com/user-attachments/assets/15c4294b-357f-4a7f-b877-ffcc991940b4)
+![image](https://github.com/user-attachments/assets/1ba4dca5-e9b4-4bf2-b406-749ce69fba51)
+![image](https://github.com/user-attachments/assets/c2d87a0d-c46e-4592-a261-3c40aab925c0)
 
 Calvicle
-![image](https://github.com/user-attachments/assets/33b138e6-6c75-4b3d-a198-52f7a14619b7)
+![image](https://github.com/user-attachments/assets/c468edf6-af91-4445-9692-1929aa3cc452)
 
 Shoulder Link
-![image](https://github.com/user-attachments/assets/6fca0768-caae-46cd-be63-60fa34dd42b6)
+![image](https://github.com/user-attachments/assets/a1dee47b-ff46-49d1-9cb8-2eece1c076be)
 
 Robotic Arm
-![image](https://github.com/user-attachments/assets/33b89bd5-7c28-4eeb-bc9e-db2f282dd314)
+![image](https://github.com/user-attachments/assets/ce8771a7-487b-4355-8602-9ef07912987f)
 
 Holder
-![image](https://github.com/user-attachments/assets/d5d08fb8-9486-4510-b9eb-cd8db0e57ad0)
+![image](https://github.com/user-attachments/assets/f62d06bb-a20a-449b-9957-297eb1df7d03)
 
 Gear
-![image](https://github.com/user-attachments/assets/cf7b5653-8023-402e-8f5f-75c797e160e7)
+![image](https://github.com/user-attachments/assets/262ec5f2-f381-4fd5-b5ff-7bcd5a380fa9)
 
-![image](https://github.com/user-attachments/assets/6cc75788-0d08-4673-b661-e253b5a07c78)
+![image](https://github.com/user-attachments/assets/4e3cbce0-79ae-4c4d-bfd9-c7f9bb7cbc76)
+
 
 ### Circuit Diagram
 ![image](https://github.com/user-attachments/assets/204af7cf-67e4-4ec0-ad21-371a95217b0b)
