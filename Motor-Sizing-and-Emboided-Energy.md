@@ -18,7 +18,7 @@ Force=m
 
 Torque=F*r
 
-     =576.2248 g-cm
+     =5760.2248 g-cm
      =5.76 kg-cm
 
 ### Motor Selection And Adaptor
