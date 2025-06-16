@@ -22,6 +22,8 @@ Torque=F*r
 
      =576.2248 kg cm
      =5.76 kg-m
-     
-|-----|-----|----|------| 
-        
+|Actuators|Quantity|Load(kg)|Current(mA)|Adaptor(V,A)|
+|-----|-----|----|------|-----|
+|Stepper|1|4.2|1200|12, 2|
+|Servo(mg995)|2|2.5|900|6, 2.5|
+|Servo(sg90) |2|1.5|300|5, 2|
