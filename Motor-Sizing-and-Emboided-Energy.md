@@ -22,6 +22,8 @@ Torque=F*r
 
      =576.2248 kg cm
      =5.76 kg-m
+
+###Motor Selection And Adaptor
 |Actuators|Quantity|Load(kg)|Current(mA)|Adaptor(V,A)|
 |-----|-----|----|------|-----|
 |Stepper|1|4.2|1200|12, 2|
