@@ -14,14 +14,12 @@ Mass of prototype=1.2*240.093688
 
 Force=m
 
-    =288.112416*9.8
-
-    =2823.5016768N
+    =288.112416 g
 
 Torque=F*r
 
-     =576.2248 kg cm
-     =5.76 kg-m
+     =576.2248 g-cm
+     =5.76 kg-cm
 
 ### Motor Selection And Adaptor
 |Actuators|Quantity|Load(kg)|Current(mA)|Adaptor(V,A)|
