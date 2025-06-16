@@ -63,4 +63,6 @@ Gear
 |Indicator| Buzzer| OTS| 01|
 |LCD| 16x4| OTS| 01|
 
+### Flowchart 
+![WhatsApp Image 2025-06-16 at 12 37 15_21886f55(1)](https://github.com/user-attachments/assets/a445dbd2-11d3-4903-889b-0218e47f1923)
 
