@@ -2,15 +2,15 @@
 
 Total Volume = 22352.35+1202.03125+677.807+43125+73120+31792.5+67824
 
-Total Volume=240093.68825
+Total Volume=240093.68825 mm^3
 
-Total Volume(in cm)=240.093688
+Total Volume=240.093688 cm^3
 
 Density of acrylic sheet=1.2g/cm^3
 
 Mass of prototype=1.2*240.093688
   
-                =288.112416g
+                =288.112416 g
 
 Force=m
 
