@@ -1,22 +1,14 @@
 ### 2D Sketch
-![image](https://github.com/user-attachments/assets/a32a1a81-964a-4ae0-814a-d0a57a9bec96)
+![image](https://github.com/user-attachments/assets/6e87bd8b-8da3-4848-b987-94269602ff05)
 
-![image](https://github.com/user-attachments/assets/26d5be35-e734-4f53-8f64-ac77f95dc628)
+![image](https://github.com/user-attachments/assets/940b94f8-dfdd-4289-a89c-423c4d264149)
+![image](https://github.com/user-attachments/assets/241bf2c5-3587-4554-bf50-3581f4b24dbc)
+![image](https://github.com/user-attachments/assets/8da366a1-0db1-493a-86d1-072398e1904c)
 
-![image](https://github.com/user-attachments/assets/6ff60626-cef3-4c7b-b23d-51a6de91fbc6)
+![image](https://github.com/user-attachments/assets/80ee67a7-be21-46c9-9c4b-55cc8fa4b2c5)
+![image](https://github.com/user-attachments/assets/c55503cc-62ab-4fc2-b9c7-4fbdda40a5a5)
 
-![image](https://github.com/user-attachments/assets/403ec916-493e-4bc1-bfcc-de5efabad959)
-
-![image](https://github.com/user-attachments/assets/1fb7e526-59bb-4fd6-ac31-1c407f0a3025)
-
-![image](https://github.com/user-attachments/assets/75e266b9-0086-403b-a1db-4f2565258dd7)
-
-![image](https://github.com/user-attachments/assets/85c8f0fb-a530-461b-83ec-0de48b9c49cc)
-
-![image](https://github.com/user-attachments/assets/45127e2d-0651-4c1a-a027-f0cb1cf9c038)
-
-![image](https://github.com/user-attachments/assets/0dff7565-ebbf-4bf7-8552-4d70b14bb4fd)
-
+![image](https://github.com/user-attachments/assets/aba3faad-7416-4e52-9f50-8e34ed5034d1)
 ### 3D Sketch
 Main base and rotating base
 ![image](https://github.com/user-attachments/assets/1ba4dca5-e9b4-4bf2-b406-749ce69fba51)
