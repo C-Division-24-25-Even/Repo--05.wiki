@@ -56,5 +56,5 @@ Gear
 |LCD| 16x4| OTS| 01|
 
 ### Flowchart 
-![WhatsApp Image 2025-06-16 at 12 37 15_21886f55(1)](https://github.com/user-attachments/assets/a445dbd2-11d3-4903-889b-0218e47f1923)
+![WhatsApp Image 2025-06-18 at 09 28 39_3a4cd9fe](https://github.com/user-attachments/assets/c1888882-ff6e-4003-8d41-c3e4143a1589)
 
