@@ -22,10 +22,10 @@ Torque=F*r
      =5.76 kg-cm
 
 ### Motor Selection And Adaptor
-|Actuators|Quantity|Load(kg)|Current(mA)|Adaptor(V,A)|
+|Actuators|Quantity|Load(kg)(At approx.5cm radius) |Current(mA)|Adaptor(V,A)|
 |-----|-----|----|------|-----|
-|Stepper|1|4.2|1200|12, 2|
-|Servo(mg995)|2|2.5|900|5, 2.5|
-|Servo(sg90) |2|1.5|300|3, 1|
+|Stepper|1|1|1200|12, 2|
+|Servo(mg995)|2|1.3|900|5, 2.5|
+|Servo(sg90) |2|0.24|300|3, 1|
 
 Stepper motor nema 17 has been chosen as the torque is nearer to 6kg-cm the adapter for stepper motor is of 12V 
